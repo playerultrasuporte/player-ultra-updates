@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de Privacidade — Player Ultra</title>
+<style>
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#0b0b12;color:#ececf4;margin:0;padding:24px 16px 64px;line-height:1.65}
+  main{max-width:760px;margin:0 auto}
+  h1{font-size:1.9rem;line-height:1.25}
+  h2{font-size:1.25rem;margin-top:2rem;color:#c084fc}
+  a{color:#c084fc}
+  .meta{color:#a5a5b8}
+  li{margin:.35rem 0}
+</style>
+</head>
+<body>
+<main>
+<h1>Política de Privacidade — Player Ultra</h1>
+<p class="meta">Última atualização: 15 de dezembro de 2026 · Contato: <a href="mailto:playerultra.suporte@gmail.com">playerultra.suporte@gmail.com</a></p>
+<p>O Player Ultra é um reprodutor de música gratuito, sem anúncios e sem assinatura. Esta política explica, de forma verdadeira e verificável no funcionamento do aplicativo, quais dados são tratados, por quê, onde ficam e como você pode controlá-los.</p>
+
+<h2>1. Uso sem conta</h2>
+<p>Todas as funções locais — ouvir músicas do aparelho, biblioteca, playlists, favoritos, equalizador, widgets e personalização — funcionam sem login e sem enviar seus arquivos para nenhum servidor. Suas músicas permanecem no seu aparelho.</p>
+
+<h2>2. Login com Google (opcional)</h2>
+<p>O login com Google é opcional e serve apenas para sincronização e para os recursos online (chat e transferências pela internet). Ao entrar, o aplicativo recebe do Google seu nome, endereço de e-mail e foto de perfil, e cria um identificador interno de conta e um ID público do Player Ultra (formato PU-XXXXXX) para outros usuários poderem encontrar você no chat. A autenticação é feita pelo Firebase Authentication, serviço do Google.</p>
+
+<h2>3. Dados guardados no Firebase/Firestore</h2>
+<p>Quando você usa os recursos online, os seguintes dados são armazenados no Cloud Firestore (Google Firebase), com regras de segurança que limitam o acesso aos participantes de cada conversa:</p>
+<ul>
+<li>Perfil: nome, foto de perfil, ID Player Ultra e identificador da conta;</li>
+<li>Sincronização opcional: favoritos e preferências de tema;</li>
+<li>Mensagens de texto do chat Global e de conversas privadas/grupos;</li>
+<li>Metadados de mensagens de voz (duração, nome do arquivo, tamanho e resumo criptográfico) — <strong>o áudio em si não é guardado no servidor</strong>;</li>
+<li>Bloqueios, denúncias e registros temporários de sinalização de transferências e de controle antispam.</li>
+</ul>
+
+<h2>4. Chat Global, conversas privadas e grupos</h2>
+<p>Mensagens do chat Global são visíveis para todos os usuários autenticados e são removidas após aproximadamente 48 horas por um processo de limpeza do próprio aplicativo; cópias recentes podem permanecer no histórico local dos aparelhos que as receberam. Conversas privadas e grupos só são acessíveis aos participantes. Você pode bloquear usuários, denunciar mensagens e apagar suas próprias mensagens do chat Global.</p>
+
+<h2>5. Mensagens de voz e transferência de músicas/arquivos</h2>
+<p>Áudios de voz e músicas compartilhadas são transferidos <strong>diretamente entre os aparelhos</strong> dos usuários (conexão ponto a ponto pela internet ou por proximidade, via Nearby Connections), sempre com aceite de quem recebe. Os arquivos não passam por servidor de armazenamento do Player Ultra; o Firestore guarda apenas os metadados e a sinalização temporária necessária para conectar os aparelhos, apagada após a transferência. Se o remetente estiver offline, o arquivo pode ficar indisponível até ele voltar. Arquivos recebidos são salvos na pasta Downloads/Player Ultra do seu aparelho.</p>
+
+<h2>6. Permissões do aparelho</h2>
+<ul>
+<li><strong>Músicas e vídeos:</strong> listar e reproduzir seus arquivos;</li>
+<li><strong>Microfone:</strong> gravar mensagens de voz e o visualizador musical, somente quando você usa esses recursos;</li>
+<li><strong>Câmera:</strong> ler QR Code de conexão local, quando você abre o leitor;</li>
+<li><strong>Bluetooth/Wi-Fi:</strong> descobrir aparelhos próximos para transferência local (Nearby);</li>
+<li><strong>Notificações:</strong> controles de reprodução;</li>
+<li><strong>Internet:</strong> login, chat, transferências e verificação de atualização no GitHub (nenhum dado pessoal é enviado nessa consulta).</li>
+</ul>
+
+<h2>7. O que não fazemos</h2>
+<ul>
+<li>Não exibimos anúncios e não usamos SDKs de publicidade;</li>
+<li>Não vendemos nem compartilhamos seus dados para marketing;</li>
+<li>Não enviamos suas músicas ou arquivos pessoais para servidores sem a sua ação explícita de compartilhar;</li>
+<li>Não coletamos localização para rastreamento.</li>
+</ul>
+
+<h2>8. Terceiros</h2>
+<p>Utilizamos serviços do Google: Firebase Authentication e Cloud Firestore (conta, perfil e mensagens), Google Play Services (Nearby Connections) e GitHub (arquivo público de verificação de atualização). O tratamento de dados por esses serviços segue as políticas de privacidade do Google e do GitHub.</p>
+
+<h2>9. Retenção e exclusão</h2>
+<p>Mensagens globais expiram em cerca de 48 horas. Registros de sinalização de transferência são temporários. Você pode excluir sua conta dentro do aplicativo (Configurações), o que apaga seu documento de sincronização e sua conta de autenticação; mensagens já enviadas a conversas podem permanecer no histórico dos outros participantes. Dados locais podem ser apagados limpando os dados do aplicativo nas configurações do Android. Para solicitar exclusão ou esclarecimentos, escreva para <a href="mailto:playerultra.suporte@gmail.com">playerultra.suporte@gmail.com</a>.</p>
+
+<h2>10. Segurança</h2>
+<p>As comunicações usam HTTPS. As regras do Firestore negam acesso por padrão, validam identidade e participantes e limitam tamanho e frequência de mensagens. Arquivos transferidos são conferidos por resumo SHA-256 antes de serem aceitos. Nenhum sistema é absolutamente seguro; em caso de incidente relevante, comunicaremos pelos canais do aplicativo.</p>
+
+<h2>11. Crianças</h2>
+<p>O Player Ultra não é direcionado a crianças e não coleta intencionalmente dados de menores de 13 anos.</p>
+
+<h2>12. Seus direitos e contato</h2>
+<p>Você pode solicitar acesso, correção ou exclusão dos seus dados, e tirar dúvidas sobre esta política, pelo e-mail <a href="mailto:playerultra.suporte@gmail.com">playerultra.suporte@gmail.com</a>. Alterações nesta política serão publicadas nesta mesma página, com nova data de atualização.</p>
+</main>
+</body>
+</html>
